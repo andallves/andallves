@@ -1,78 +1,91 @@
-# 👋 Olá, eu sou André Alves
+<a href="https://portfolio-andallves-projects.vercel.app/">
+  <img src="assets/cabecalho.svg" width="100%" alt="Andre Alves, desenvolvedor fullstack. Construindo com Angular, React, C# e .NET e SQL Server.">
+</a>
 
-## 🔭 Desenvolvedor Full Stack
+<p>
+  <a href="https://portfolio-andallves-projects.vercel.app/"><img src="assets/botao-portfolio.svg" height="44" alt="Ver portfólio"></a>
+  <a href="https://www.linkedin.com/in/andre-alves-pereira-02738114b/"><img src="assets/botao-linkedin.svg" height="44" alt="LinkedIn"></a>
+  <a href="https://portfolio-andallves-projects.vercel.app/#contact"><img src="assets/botao-contato.svg" height="44" alt="Fale comigo"></a>
+  <a href="https://portfolio-andallves-projects.vercel.app/assets/docs/Andre_Alves_Pereira_CV.pdf"><img src="assets/botao-curriculo.svg" height="44" alt="Baixar currículo"></a>
+</p>
 
-💼 Desenvolvedor focado em aplicações web modernas com **Angular**, **React**, **TypeScript** e em constante evolução no backend com **C#** e **ASP.NET Core**.  
-🎯 Apaixonado por escrever código limpo, criar interfaces intuitivas e buscar soluções escaláveis para problemas reais.
+<br>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titulo-sobre-escuro.svg">
+  <img src="assets/titulo-sobre-claro.svg" width="100%" alt="Sobre">
+</picture>
 
-## 👨‍💻 Sobre Mim
+Sou desenvolvedor fullstack e estudo Ciência da Computação no IFCE. Trabalho com **Angular** e **React** no frontend e com **C# e .NET** no backend, sobre **SQL Server, PostgreSQL e MySQL**.
 
-Sou estudante de Ciência da Computação pelo IFCE (conclusão em 2026) e venho me desenvolvendo através de projetos próprios e acadêmicos. Tenho experiência com front-end usando Angular e React, e atualmente estou me aprofundando em arquitetura backend com .NET e PostgreSQL.
+Gosto de deixar o código fácil de manter: crio e consumo APIs REST, separo leitura e escrita com **CQRS** e organizo o projeto em camadas com **Clean Architecture**.
 
-Estou sempre em busca de aprender novas tecnologias, boas práticas e entregar soluções com qualidade.
+| Formação | Base | No dia a dia | Como organizo |
+| --- | --- | --- | --- |
+| Ciência da Computação, IFCE | Fortaleza, CE | Angular, React, C# e .NET | Clean Architecture, CQRS e SOLID |
 
----
+<br>
 
-## 🚀 Projetos em Destaque
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titulo-stack-escuro.svg">
+  <img src="assets/titulo-stack-claro.svg" width="100%" alt="Stack">
+</picture>
 
-- 🦸‍♂️ [SuperHero Registry](https://github.com/andallves/superhero-registry)  
-  CRUD de heróis com Angular + .NET + PostgreSQL + CQRS + Clean Architecture.
+<img src="assets/stack.svg" width="100%" alt="Angular, TypeScript, React, SCSS, JavaScript, Tailwind, Node.js, Git, C#, .NET, SQL Server, PostgreSQL, MySQL, Docker, RabbitMQ e GitHub.">
 
-- 💰 [Sistema de Controle Financeiro](https://github.com/andallves/finance-app)  
-  Gerenciamento de receitas, despesas, metas e orçamento mensal com Angular e .NET.
+<br>
 
-- 🧠 [Donna.AI](https://github.com/andallves/donna-ai)  
-  Assistente virtual com IA voltada para psicologia. Projeto conceitual desenvolvido em equipe.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titulo-projetos-escuro.svg">
+  <img src="assets/titulo-projetos-claro.svg" width="100%" alt="Projetos em destaque">
+</picture>
 
----
+<p>
+  <a href="https://github.com/andallves/zenvus"><img src="assets/projeto-zenvus.svg" width="49%" alt="Zenvus: controle financeiro pessoal com Angular, C#, .NET, MySQL e MediatR."></a>
+  <a href="https://avisos.maracanau.ifce.edu.br/avisos"><img src="assets/projeto-avisos.svg" width="49%" alt="Sistema de Avisos do IFCE Maracanaú, com Angular, C# e ASP.NET Core."></a>
+  <a href="https://intranet.maracanau.ifce.edu.br/login"><img src="assets/projeto-intranet.svg" width="49%" alt="Intranet IFCE Maracanaú: módulo de notificações em tempo real com Angular, C# e SignalR."></a>
+  <a href="https://github.com/andallves/cubos-movie-ux"><img src="assets/projeto-cubos-movie.svg" width="49%" alt="Cubos Movie: busca e detalhes de filmes com React, TypeScript e a API do TMDB."></a>
+</p>
 
-## 🧰 Tecnologias que uso
+<br>
 
-### 🖥️ Frontend
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titulo-github-escuro.svg">
+  <img src="assets/titulo-github-claro.svg" width="100%" alt="No GitHub">
+</picture>
 
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![SCSS](https://img.shields.io/badge/SCSS-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+<p>
+  <img src="assets/numeros.svg" width="49%" alt="Andre em números: commits, pull requests, repositórios e estrelas.">
+  <img src="assets/linguagens.svg" width="49%" alt="Linguagens mais usadas nos repositórios públicos.">
+</p>
 
-### ⚙️ Backend
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/andallves/andallves/output/cobrinha-escura.svg">
+  <img src="https://raw.githubusercontent.com/andallves/andallves/output/cobrinha-clara.svg" width="100%" alt="Gráfico de contribuições com uma cobrinha comendo os quadrados.">
+</picture>
 
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+<br>
 
-### 🗃️ Banco de Dados
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/titulo-experiencia-escuro.svg">
+  <img src="assets/titulo-experiencia-claro.svg" width="100%" alt="Experiência">
+</picture>
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/experiencia-escuro.svg">
+  <img src="assets/experiencia-claro.svg" width="100%" alt="Desenvolvedor Fullstack na Viceri SEIDOR (jul a set 2025). Desenvolvedor Frontend na Coffee AI, freelancer (jan a abr 2025). Desenvolvedor Fullstack no NDS do IFCE (ago 2023 a abr 2025). Ciência da Computação no Instituto Federal do Ceará (desde out 2018).">
+</picture>
 
----
+<br>
 
-## 📚 Aprendendo Atualmente
+<a href="https://portfolio-andallves-projects.vercel.app/#contact">
+  <img src="assets/contato.svg" width="100%" alt="Tem uma ideia ou uma vaga aberta? Vamos conversar. WhatsApp (85) 9 9279-4032, LinkedIn Andre Alves Pereira e portfólio.">
+</a>
 
-- ASP.NET Core 8 com Clean Architecture e CQRS  
-- PostgreSQL com Docker  
-- Angular 17 com Standalone Components  
-- Testes unitários (NUnit, Jasmine)
+<p>
+  <a href="https://wa.me/558592794032">WhatsApp</a> &nbsp;|&nbsp;
+  <a href="https://www.linkedin.com/in/andre-alves-pereira-02738114b/">LinkedIn</a> &nbsp;|&nbsp;
+  <a href="https://portfolio-andallves-projects.vercel.app/">Portfólio</a>
+</p>
 
----
-
-## 📊 GitHub Stats
-
-![André's GitHub Stats](https://github-readme-stats.vercel.app/api?username=andallves&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=andallves&layout=compact&theme=radical)
-
----
-
-## 🌐 Contato
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/andre-alves-pereira)
-[![Portfólio](https://img.shields.io/badge/-Portfólio-000?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-andallves-projects.vercel.app/)
-[![Gmail](https://img.shields.io/badge/-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:andrealves10a@gmail.com)
-
----
-
-✨ Obrigado por visitar meu perfil! Fique à vontade para explorar meus projetos e conectar-se comigo!
+<sub>Feito em Fortaleza, com o mesmo visual do meu portfólio. As imagens saem de <code>scripts/gerar.py</code> e os números se atualizam sozinhos todo dia.</sub>

@@ -151,7 +151,10 @@ def seta(cx, cy, cor):
 # ---------------------------------------------------------------- cabeçalho
 
 def cabecalho():
-    W, H = 846, 372
+    desc = ('Desenvolvedor fullstack em Fortaleza. Construo sistemas web com Angular e React na interface e '
+            'C# com .NET no servidor, organizados em camadas para crescer sem virar bagunça.')
+    linhas_desc = quebrar(desc, F['corpo'], 15, 380)
+    W, H = 846, max(372, 302 + (len(linhas_desc) - 1) * 23 + 47)
     s = Svg(W, H, 'Andre Alves, desenvolvedor fullstack. Construindo com Angular, React, C# e .NET e SQL Server.')
     s.defs += [
         '<pattern id="pontos" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="rgba(150,205,218,0.16)"/></pattern>',
@@ -205,8 +208,7 @@ def cabecalho():
         s.add(f'<g class="gira" style="animation-delay:{i * 2.5}s">', s.texto(round(x_gira, 1), 272, palavra, 'frase', 22, CIANO), '</g>')
     s.add('</g>')
 
-    desc = 'Desenvolvedor fullstack em Fortaleza, organizando sistemas em camadas para crescer sem virar bagunça.'
-    for i, linha in enumerate(quebrar(desc, F['corpo'], 15, 380)):
+    for i, linha in enumerate(linhas_desc):
         s.add(s.texto(36, 302 + i * 23, linha, 'corpo', 15, TEXTO_2))
 
     # pilha de camadas, a mesma do portfólio, em projeção isométrica
@@ -268,13 +270,15 @@ def titulo(slug, texto, legenda):
 
 def stack():
     linhas = [
-        [('angular', 'Angular', 1), ('typescript', 'TypeScript', 1), ('react', 'React', 1), ('sass', 'SCSS', 0),
-         ('javascript', 'JavaScript', 0), ('tailwind', 'Tailwind', 0), ('node', 'Node.js', 0), ('git', 'Git', 0)],
-        [('csharp', 'C#', 1), ('dotnet', '.NET', 1), ('sql_server', 'SQL Server', 1), ('postgres', 'PostgreSQL', 0),
-         ('mysql', 'MySQL', 0), ('docker', 'Docker', 0), ('rabbitmq', 'RabbitMQ', 0), ('github', 'GitHub', 0)],
+        [('angular', 'Angular', 1), ('typescript', 'TypeScript', 1), ('javascript', 'JavaScript', 1), ('html', 'HTML5', 1),
+         ('css', 'CSS3', 1), ('sass', 'Sass', 1), ('react', 'React', 0), ('tailwind', 'Tailwind CSS', 0),
+         ('bootstrap', 'Bootstrap', 0), ('csharp', 'C#', 1), ('dotnet', '.NET', 1), ('node', 'Node.js', 0)],
+        [('nest', 'NestJS', 0), ('rabbitmq', 'RabbitMQ', 0), ('sql_server', 'SQL Server', 1), ('postgres', 'PostgreSQL', 1),
+         ('mysql', 'MySQL', 0), ('json', 'JSON', 0), ('git', 'Git', 1), ('github', 'GitHub', 1),
+         ('gitlab', 'GitLab', 1), ('docker', 'Docker', 0), ('aws', 'AWS', 0), ('jest', 'Jest', 0)],
     ]
     W, H = 846, 124
-    s = Svg(W, H, 'Stack: Angular, TypeScript, React, SCSS, JavaScript, Tailwind, Node.js, Git, C#, .NET, SQL Server, PostgreSQL, MySQL, Docker, RabbitMQ e GitHub.')
+    s = Svg(W, H, 'Stack: ' + ', '.join(r for linha in linhas for _, r, _ in linha) + '.')
     s.defs += [f'<clipPath id="moldura"><rect width="{W}" height="{H}" rx="14"/></clipPath>',
                '<linearGradient id="borda" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".08" stop-color="#fff"/><stop offset=".92" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>',
                f'<mask id="esmaece"><rect width="{W}" height="{H}" fill="url(#borda)"/></mask>']
@@ -303,11 +307,12 @@ def stack():
 # ---------------------------------------------------------------- projetos
 
 PROJETOS = [
-    ('zenvus', 'Zenvus', 'Fullstack', 'Pessoal', 'Controle financeiro pessoal com contas, orçamentos, metas e relatórios.', ['Angular', 'C#', '.NET', 'MySQL', 'MediatR']),
-    ('avisos', 'Sistema de Avisos', 'Fullstack', 'IFCE', 'Publicação dos avisos do IFCE Maracanaú, com acesso por perfil e JWT.', ['Angular', 'C#', 'ASP.NET Core']),
-    ('intranet', 'Intranet IFCE Maracanaú', 'Fullstack', 'IFCE', 'Portal interno do campus. Fiz o módulo de notificações em tempo real.', ['Angular', 'C#', 'SignalR']),
-    ('cubos-movie', 'Cubos Movie', 'Frontend', 'Desafio técnico', 'Busca, filtros e detalhes de filmes com a API do TMDB.', ['React', 'TypeScript', 'Vitest']),
-]
+    ('qualityflux', 'QualityFlux', 'Fullstack', 'Produto', 'Gestão da qualidade (SGQ) para empresas ISO 9001, com documentos, auditorias e árvore de processos.', ['Angular', 'C#', 'PostgreSQL', 'AWS']),
+    ('zenvus', 'Zenvus', 'Fullstack', 'Pessoal', 'Controle financeiro pessoal com contas, receitas, despesas, orçamentos, metas e relatórios.', ['Angular', 'TypeScript', 'C#', '.NET', 'MySQL', 'MediatR']),
+    ('bodega', 'Bodega', 'Fullstack', 'Pessoal', 'Sistema de gestão para mercadinhos e pequenos mercados, com faturamento de até R$ 500 mil por mês.', ['Angular', 'C#', '.NET']),
+    ('avisos', 'Sistema de Avisos', 'Fullstack', 'IFCE', 'Publicação e gestão dos avisos do IFCE Maracanaú, com acesso por perfil e autenticação JWT.', ['Angular', 'TypeScript', 'C#', 'ASP.NET Core']),
+    ('intranet', 'Intranet IFCE Maracanaú', 'Fullstack', 'IFCE', 'Portal interno do campus. Desenvolvi o módulo de notificações em tempo real.', ['Angular', 'C#', 'SignalR', 'MySQL']),
+    ('lockerease', 'LockerEase', 'Fullstack', 'Acadêmico', 'Reserva e gestão de armários em Blazor. Projeto acadêmico de POO com arquitetura MVC.', ['C#', '.NET', 'Blazor'])]
 
 
 def projeto(i, slug, nome, stack_, contexto, resumo, tags):
@@ -335,10 +340,10 @@ def projeto(i, slug, nome, stack_, contexto, resumo, tags):
 # ---------------------------------------------------------------- experiência
 
 EXPERIENCIA = [
+    ('mar 2026 – atual', 'Analista de Sistemas Júnior', 'Target Sistemas', 'trabalho'),
     ('jul 2025 – set 2025', 'Desenvolvedor Fullstack', 'Viceri SEIDOR', 'trabalho'),
-    ('jan 2025 – abr 2025', 'Desenvolvedor Frontend', 'Coffee AI, freelancer', 'trabalho'),
-    ('ago 2023 – abr 2025', 'Desenvolvedor Fullstack', 'NDS, IFCE', 'anterior'),
-    ('out 2018 – atual', 'Ciência da Computação', 'Instituto Federal do Ceará', 'estudo'),
+    ('ago 2023 – abr 2025', 'Desenvolvedor Fullstack', 'NDS, Núcleo de Desenvolvimento de Software do IFCE', 'anterior'),
+    ('out 2018 – atual', 'Ciência da Computação', 'Instituto Federal do Ceará (IFCE)', 'estudo'),
 ]
 
 
@@ -369,7 +374,7 @@ def experiencia():
 
 def contato():
     W, H = 846, 216
-    itens = [('WhatsApp', '(85) 9 9279-4032'), ('LinkedIn', 'Andre Alves Pereira'), ('Portfólio', 'portfolio-andallves-projects.vercel.app')]
+    itens = [('WhatsApp', '(85) 9 9279-4032'), ('LinkedIn', 'Andre Alves Pereira'), ('Portfólio', 'andrealves.dev.br/portfolio')]
     if os.environ.get('PERFIL_EMAIL'):
         itens = [('E-mail', os.environ['PERFIL_EMAIL'])] + itens[:2]
     s = Svg(W, H, 'Tem uma ideia ou uma vaga aberta? Vamos conversar. ' + '; '.join(f'{r}: {v}' for r, v in itens))
@@ -485,10 +490,10 @@ def main():
     botao('botao-contato.svg', 'Fale comigo')
     botao('botao-curriculo.svg', 'Baixar currículo')
     titulo('sobre', 'Sobre', 'Curioso por natureza, desenvolvedor por escolha')
-    titulo('stack', 'Stack', 'O que uso no trabalho de todo dia')
-    titulo('projetos', 'Projetos em destaque', 'Sistemas do IFCE, freelas e estudos')
+    titulo('stack', 'Stack', 'O que uso no trabalho de todo dia e o que já levei para projetos')
+    titulo('projetos', 'Projetos em destaque', 'Sistemas em uso no IFCE, trabalhos freelance e estudos')
     titulo('github', 'No GitHub', 'Atualizado sozinho todo dia')
-    titulo('experiencia', 'Experiência', 'Onde trabalhei e onde estudo')
+    titulo('experiencia', 'Experiência', 'Onde trabalhei, o que construí em cada lugar e onde estudo')
     stack()
     for i, p in enumerate(PROJETOS):
         projeto(i, *p)
